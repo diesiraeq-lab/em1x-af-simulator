@@ -2,7 +2,7 @@
 
 # E-M1X AF Simulator
 
-한국어 · [English ↓](#english)
+**한국어**　|　**[English version ↗](README.en.md)**　|　[English below ↓](#english)
 
 **추적 표시가 피사체 위에 있어도 초점은 벗어날 수 있을까요?**
 
